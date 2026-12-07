@@ -1,17 +1,23 @@
 import {
   siAngular,
   siBootstrap,
+  siClaudecode,
   siCss,
+  siDigitalocean,
+  siDocker,
   siFacebook,
   siGit,
   siGithub,
+  siGithubcopilot,
   siHtml5,
   siInstagram,
   siIonic,
   siJavascript,
   siJinja,
+  siNginx,
   siNodedotjs,
   siPython,
+  siQwen,
   siReact,
   siReactivex,
   siSass,
@@ -19,7 +25,10 @@ import {
   siWhatsapp,
 } from 'simple-icons';
 
-/** Marcas de Simple Icons (CC0): un path monocromo que hereda currentColor. */
+/**
+ * Marcas de Simple Icons (CC0): un path monocromo que hereda currentColor.
+ * AWS y ChatGPT no están en Simple Icons; TechIcon les pone un icono genérico.
+ */
 export const TECH_ICONS = {
   angular: siAngular,
   react: siReact,
@@ -35,6 +44,12 @@ export const TECH_ICONS = {
   bootstrap: siBootstrap,
   nodejs: siNodedotjs,
   git: siGit,
+  nginx: siNginx,
+  digitalocean: siDigitalocean,
+  docker: siDocker,
+  claudeCode: siClaudecode,
+  copilot: siGithubcopilot,
+  qwen: siQwen,
 };
 
 export const SOCIAL_ICONS = {

@@ -2,6 +2,9 @@
  * Trayectoria profesional (fuente: currículum en PDF + confirmación del autor).
  * Los textos (puesto, logros) se traducen: locales -> experience.<id>.*
  *
+ * `type`: employment | freelance | cofounder; los dos últimos se marcan con una
+ * etiqueta en la interfaz.
+ *
  * `end: null` significa que el puesto sigue vigente. Ochoa y Fragmento se
  * solapan a propósito: son un empleo y una colaboración freelance en paralelo,
  * y por eso `type` distingue una cosa de la otra en la interfaz.
@@ -9,6 +12,26 @@
  * Orden: primero lo vigente, después lo pasado de más reciente a más antiguo.
  */
 export const experience = [
+  {
+    id: 'vincudent',
+    company: 'Vincudent',
+    location: 'Los Mochis, Sin.',
+    start: '2026-09',
+    end: null,
+    type: 'cofounder',
+    tech: ['angular', 'typescript', 'rxjs', 'nodejs'],
+    projects: ['vincudent'],
+  },
+  {
+    id: 'laCarreta',
+    company: 'La Carreta Mexican Food',
+    location: 'Santa Ana, CA (remoto)',
+    start: '2026-09',
+    end: null,
+    type: 'freelance',
+    tech: ['angular', 'typescript', 'rxjs', 'nodejs'],
+    projects: ['laCarreta'],
+  },
   {
     id: 'ochoa',
     company: 'Ochoa Technology',

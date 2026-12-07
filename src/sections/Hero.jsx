@@ -8,7 +8,6 @@ import { profile } from '@/data/profile';
 import { projects } from '@/data/projects';
 import { technologies } from '@/data/skills';
 import { yearsOfExperience } from '@/utils/dates';
-import resumePdf from '@/assets/portafolio.pdf';
 import portrait from '@/assets/img/about.webp';
 import './Hero.css';
 
@@ -53,7 +52,7 @@ export default function Hero() {
           </p>
 
           <div className="hero__actions">
-            <a className="btn btn--primary" href={resumePdf} target="_blank" rel="noreferrer">
+            <a className="btn btn--primary" href={profile.resume[i18n.language] ?? profile.resume.es} target="_blank" rel="noreferrer">
               <UiIcon name="download" size={17} />
               {t('hero.ctaResume')}
             </a>

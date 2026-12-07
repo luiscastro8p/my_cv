@@ -1,3 +1,6 @@
+import resumeEs from '@/assets/CV_Luis_Castro_ES.pdf';
+import resumeEn from '@/assets/CV_Luis_Castro_EN.pdf';
+
 /**
  * Datos de identidad del sitio. Todo lo traducible vive en src/i18n/locales;
  * aquí sólo hay hechos y URLs.
@@ -16,8 +19,8 @@ export const profile = {
   careerStart: '2018-08-01',
   available: true,
   resume: {
-    es: 'portafolio.pdf',
-    en: null,
+    es: resumeEs,
+    en: resumeEn,
   },
   social: [
     { id: 'github', url: 'https://github.com/luiscastro8p' },

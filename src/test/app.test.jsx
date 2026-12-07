@@ -41,16 +41,17 @@ describe('idiomas por ruta', () => {
 });
 
 describe('trayectoria', () => {
-  it('marca como vigentes los dos puestos simultáneos', async () => {
+  it('marca como vigentes los puestos simultáneos', async () => {
     renderApp('/');
-    // Ochoa (empleo) y Fragmento (freelance) corren en paralelo hoy.
-    expect(await screen.findAllByText('En curso')).toHaveLength(2);
-    expect(screen.getAllByText('Actualidad', { exact: false })).toHaveLength(2);
+    // Vincudent, La Carreta, Ochoa y Fragmento corren en paralelo hoy.
+    expect(await screen.findAllByText('En curso')).toHaveLength(4);
+    expect(screen.getAllByText('Actualidad', { exact: false })).toHaveLength(4);
   });
 
-  it('etiqueta las colaboraciones freelance para que el solape se entienda', () => {
+  it('etiqueta las colaboraciones freelance y la cofundación para que el solape se entienda', () => {
     renderApp('/');
-    expect(screen.getAllByText('Freelance')).toHaveLength(2);
+    expect(screen.getAllByText('Freelance')).toHaveLength(3);
+    expect(screen.getByText('Cofundador')).toBeInTheDocument();
   });
 
   it('traduce el nombre genérico de los proyectos independientes', () => {

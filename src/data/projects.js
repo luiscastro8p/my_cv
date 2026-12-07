@@ -1,3 +1,5 @@
+import laCarreta from '@/assets/img/works/lacarreta.webp';
+import vincudent from '@/assets/img/works/vincudent.webp';
 import boletiza from '@/assets/img/works/boletiza.webp';
 import unaFlor from '@/assets/img/works/una_flor.webp';
 import fuelbishop from '@/assets/img/works/fuelbishop.webp';
@@ -18,6 +20,22 @@ import alma from '@/assets/img/works/alma.webp';
  * enlaces públicos que mostrar.
  */
 export const projects = [
+  {
+    id: 'vincudent',
+    img: vincudent,
+    tech: ['angular', 'typescript', 'rxjs', 'nodejs'],
+    company: null,
+    url: null,
+    featured: true,
+  },
+  {
+    id: 'laCarreta',
+    img: laCarreta,
+    tech: ['angular', 'typescript', 'rxjs', 'nodejs'],
+    company: null,
+    url: null,
+    featured: true,
+  },
   {
     id: 'boletiza',
     img: boletiza,

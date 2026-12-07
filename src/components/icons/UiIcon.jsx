@@ -48,7 +48,9 @@ const PATHS = {
     </>
   ),
   list: <path d="M4 6.5h16M4 12h16M4 17.5h16" />,
-  external: <path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4" />,
+  external: (
+    <path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4" />
+  ),
   arrowRight: <path d="M4 12h15m0 0-5.5-5.5M19 12l-5.5 5.5" />,
   check: <path d="m4.5 12.5 5 5 10-11" />,
   alert: (
@@ -69,6 +71,8 @@ const PATHS = {
       <circle cx="12" cy="10" r="2.6" />
     </>
   ),
+  chat: <path d="M20 12a8 8 0 0 1-11.6 7.14L4 20l.9-4.1A8 8 0 1 1 20 12z" />,
+  cloud: <path d="M7 18.5h10.5a4 4 0 0 0 .6-7.96A6 6 0 0 0 6.6 9.6 4.5 4.5 0 0 0 7 18.5z" />,
 };
 
 export default function UiIcon({ name, size = 22, strokeWidth = 1.75, className }) {

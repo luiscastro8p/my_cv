@@ -63,10 +63,27 @@
   "experience": {
     "title": "experience",
     "heading": "Work experience",
-    "intro": "The teams and projects I've worked with. Today I combine my role at Ochoa Technology with freelance work for Fragmento.",
+    "intro": "The teams and projects I've worked with. Today I combine my role at Ochoa Technology with Vincudent, the platform I co-founded, and freelance work.",
     "present": "Present",
     "educationTitle": "Education",
     "items": {
+      "vincudent": {
+        "role": "Co-founder & Full-Stack Developer",
+        "bullets": [
+          "Multi-company platform for dental clinics: each clinic runs under its own name, logo and data, isolated from the rest.",
+          "Built clinical records with a dental chart, per-branch scheduling, treatments, insurance claims and patient payments.",
+          "Angular frontend with standalone components and signals; REST API in Node.js with Express 5, TypeScript, Prisma and PostgreSQL, with JWT authentication.",
+          "Self-managed deployment with Docker and Caddy, automated backups and end-to-end tests with Playwright."
+        ]
+      },
+      "laCarreta": {
+        "role": "Full-Stack Developer",
+        "bullets": [
+          "Bilingual (EN/ES) event catering site with packages, gallery, reviews and a quote form, prerendered for SEO.",
+          "Admin panel to handle quote requests, packages, closed dates and users, with email notifications.",
+          "Angular frontend and a REST API in Node.js with Express 5, Prisma and PostgreSQL, deployed with Docker."
+        ]
+      },
       "ochoa": {
         "role": "Front-End Development Lead",
         "bullets": [
@@ -116,18 +133,21 @@
     },
     "types": {
       "freelance": "Freelance",
-      "employment": "Full-time"
+      "employment": "Full-time",
+      "cofounder": "Co-founder"
     },
     "current": "Ongoing"
   },
   "skills": {
     "title": "skills",
     "heading": "What I work with",
-    "intro": "A solid foundation in JavaScript and TypeScript, focused on the Angular and React ecosystems. Comfortable with Git, agile teamwork and debugging problems in real-world environments.",
+    "intro": "A solid foundation in JavaScript and TypeScript, focused on the Angular and React ecosystems. Comfortable with Git, agile teamwork and debugging problems in real-world environments. I also set up the servers my projects run on: Nginx on AWS and DigitalOcean serving frontend and backend, with a custom domain and HTTPS. I build AI tools into my workflow: today I mainly use Claude Code, and I have also worked with GitHub Copilot, Qwen and ChatGPT.",
     "groups": {
       "language": "Languages & styling",
       "framework": "Frameworks & libraries",
-      "tooling": "Tooling"
+      "tooling": "Tooling",
+      "infra": "Servers & deployment",
+      "ai": "AI tools"
     }
   },
   "projects": {
@@ -141,6 +161,14 @@
     "atCompany": "At {{company}}",
     "visit": "Visit site",
     "items": {
+      "vincudent": {
+        "title": "Vincudent",
+        "description": "Multi-company platform for dental clinics that I co-founded and build: clinical records with a dental chart, per-branch scheduling, insurance claims and patient payments. Angular frontend and a Node.js API with Express, Prisma and PostgreSQL."
+      },
+      "laCarreta": {
+        "title": "La Carreta Mexican Food",
+        "description": "Bilingual event catering site with a package quote builder and an admin panel to handle requests, packages, closed dates and users. Angular frontend and a Node.js API with Express, Prisma and PostgreSQL."
+      },
       "boletiza": {
         "title": "Boletiza",
         "description": "Admin and public platform for event management and online ticket sales. I integrated the Mercado Pago gateway, dynamic section selection and an interactive seat map, on a monorepo architecture sharing components between web and React Native."

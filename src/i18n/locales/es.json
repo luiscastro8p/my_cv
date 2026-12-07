@@ -63,10 +63,27 @@
   "experience": {
     "title": "experiencia",
     "heading": "Experiencia profesional",
-    "intro": "Estos son los equipos y proyectos donde he trabajado. Hoy combino mi puesto en Ochoa Technology con colaboraciones freelance en Fragmento.",
+    "intro": "Estos son los equipos y proyectos donde he trabajado. Hoy combino mi puesto en Ochoa Technology con Vincudent, la plataforma que cofundé, y colaboraciones freelance.",
     "present": "Actualidad",
     "educationTitle": "Educación",
     "items": {
+      "vincudent": {
+        "role": "Cofundador y desarrollador Full-Stack",
+        "bullets": [
+          "Plataforma multi-empresa para clínicas dentales: cada clínica opera con su propio nombre, logotipo y datos, aislados del resto.",
+          "Desarrollo de expediente clínico con odontograma, agenda por sucursal, tratamientos, cobros a aseguradoras y pagos de pacientes.",
+          "Frontend en Angular con standalone components y signals; API REST en Node.js con Express 5, TypeScript, Prisma y PostgreSQL, con autenticación JWT.",
+          "Despliegue propio con Docker y Caddy, respaldos automatizados y pruebas end-to-end con Playwright."
+        ]
+      },
+      "laCarreta": {
+        "role": "Desarrollador Full-Stack",
+        "bullets": [
+          "Sitio bilingüe (ES/EN) de catering para eventos con paquetes, galería, reseñas y formulario de cotización, prerenderizado para SEO.",
+          "Panel administrativo para atender solicitudes de cotización, paquetes, días cerrados y usuarios, con avisos por correo.",
+          "Angular en el frontend y API REST en Node.js con Express 5, Prisma y PostgreSQL, desplegada con Docker."
+        ]
+      },
       "ochoa": {
         "role": "Líder de desarrollo Front-End",
         "bullets": [
@@ -116,18 +133,21 @@
     },
     "types": {
       "freelance": "Freelance",
-      "employment": "Tiempo completo"
+      "employment": "Tiempo completo",
+      "cofounder": "Cofundador"
     },
     "current": "En curso"
   },
   "skills": {
     "title": "habilidades",
     "heading": "Con qué trabajo",
-    "intro": "Base sólida en JavaScript y TypeScript, con foco en el ecosistema Angular y React. Domino Git, el trabajo en equipo con metodologías ágiles y la depuración de problemas en entornos reales.",
+    "intro": "Base sólida en JavaScript y TypeScript, con foco en el ecosistema Angular y React. Domino Git, el trabajo en equipo con metodologías ágiles y la depuración de problemas en entornos reales. También monto los servidores donde corren mis proyectos: Nginx en AWS y DigitalOcean para servir frontend y backend, con dominio propio y HTTPS. Integro herramientas de IA en mi flujo de trabajo: hoy uso principalmente Claude Code, y también he trabajado con GitHub Copilot, Qwen y ChatGPT.",
     "groups": {
       "language": "Lenguajes y estilos",
       "framework": "Frameworks y librerías",
-      "tooling": "Herramientas"
+      "tooling": "Herramientas",
+      "infra": "Servidores y despliegue",
+      "ai": "Herramientas de IA"
     }
   },
   "projects": {
@@ -141,6 +161,14 @@
     "atCompany": "En {{company}}",
     "visit": "Visitar sitio",
     "items": {
+      "vincudent": {
+        "title": "Vincudent",
+        "description": "Plataforma multi-empresa para clínicas dentales que cofundé y desarrollo: expediente clínico con odontograma, agenda por sucursal, cobros a aseguradoras y pagos de pacientes. Frontend en Angular y API en Node.js con Express, Prisma y PostgreSQL."
+      },
+      "laCarreta": {
+        "title": "La Carreta Mexican Food",
+        "description": "Sitio bilingüe de catering para eventos con cotizador de paquetes y un panel administrativo para atender solicitudes, paquetes, días cerrados y usuarios. Angular en el frontend y API en Node.js con Express, Prisma y PostgreSQL."
+      },
       "boletiza": {
         "title": "Boletiza",
         "description": "Plataforma administrativa y pública para la gestión de eventos y venta de boletos en línea. Integré la pasarela de pago de Mercado Pago, la selección dinámica de secciones y un mapa de asientos interactivo, sobre una arquitectura monorepo que comparte componentes entre la web y React Native."
