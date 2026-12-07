@@ -27,8 +27,8 @@ function TimelineItem({ item, locale, index }) {
           <div>
             <h3 className="timeline__company">
               {companyName(item, t)}
-              {item.type === 'freelance' ? (
-                <span className="timeline__tag">{t('experience.types.freelance')}</span>
+              {item.type !== 'employment' ? (
+                <span className="timeline__tag">{t(`experience.types.${item.type}`)}</span>
               ) : null}
             </h3>
             <p className="timeline__role">{t(`experience.items.${item.id}.role`)}</p>
